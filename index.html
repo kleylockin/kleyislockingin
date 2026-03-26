@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Askley | Futuristic Developer</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+
+/* ===== BASIC RESET ===== */
+body{
+    margin:0;
+    font-family:'Orbitron',sans-serif;
+    background:black;
+    color:white;
+    text-align:center;
+    overflow-x:hidden;
+}
+
+/* ===== STARS BACKGROUND ===== */
+body::before{
+    content:"";
+    position:fixed;
+    width:100%;
+    height:100%;
+    background:url("https://www.transparenttextures.com/patterns/stardust.png");
+    opacity:0.3;
+    z-index:-1;
+}
+
+/* ===== PROFILE ===== */
+.profile-container{
+    margin-top:60px;
+}
+
+.profile-pic{
+    width:170px;
+    height:170px;
+    border-radius:50%;
+    border:3px solid cyan;
+    box-shadow:
+        0 0 20px cyan,
+        0 0 40px blue,
+        0 0 60px purple;
+    object-fit:cover;
+    animation:float 4s ease-in-out infinite;
+}
+
+/* floating animation */
+@keyframes float{
+    0%{transform:translateY(0);}
+    50%{transform:translateY(-12px);}
+    100%{transform:translateY(0);}
+}
+
+/* ===== TITLE ===== */
+.glow{
+    font-size:42px;
+    margin-top:15px;
+    text-shadow:
+        0 0 10px cyan,
+        0 0 20px blue,
+        0 0 40px purple;
+}
+
+/* ===== NAV ===== */
+nav{
+    margin-top:30px;
+}
+
+nav a{
+    margin:15px;
+    text-decoration:none;
+    color:cyan;
+    font-weight:bold;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:white;
+    text-shadow:0 0 10px cyan;
+}
+
+/* ===== SECTIONS ===== */
+section{
+    padding:60px 20px;
+}
+
+.card{
+    background:rgba(255,255,255,0.05);
+    border:1px solid cyan;
+    margin:20px auto;
+    width:70%;
+    padding:20px;
+    border-radius:12px;
+    box-shadow:0 0 15px cyan;
+}
+
+/* ===== DANCING BANANA ===== */
+.banana{
+    position:fixed;
+    bottom:20px;
+    left:20px;
+    width:120px;
+    animation:dance 1s infinite alternate;
+}
+
+/* banana bounce */
+@keyframes dance{
+    from{transform:rotate(-8deg);}
+    to{transform:rotate(8deg);}
+}
+
+footer{
+    padding:20px;
+    opacity:0.7;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- ===== PROFILE SECTION ===== -->
+<header>
+
+<div class="profile-container">
+
+<!-- PROFILE IMAGE -->
+<img src="profile.png"
+     alt="Profile Picture"
+     class="profile-pic"
+     onerror="this.src='https://via.placeholder.com/170';">
+
+<h1 class="glow">ASKLEY</h1>
+
+<p>Futuristic Developer • BSIT Student • Tech Explorer</p>
+
+</div>
+
+</header>
+
+<!-- ===== NAVIGATION ===== -->
+<nav>
+<a href="#about">ABOUT</a>
+<a href="#projects">PROJECTS</a>
+<a href="#skills">SKILLS</a>
+<a href="#contact">CONTACT</a>
+</nav>
+
+<!-- ===== ABOUT ===== -->
+<section id="about">
+<h2>About Me</h2>
+<p>
+I am a BSIT student passionate about software development,
+databases, networking, and futuristic technologies.
+</p>
+</section>
+
+<!-- ===== PROJECTS ===== -->
+<section id="projects">
+<h2>Projects</h2>
+
+<div class="card">
+<h3>Inventory Control System</h3>
+<p>Advanced database documentation and system design.</p>
+</div>
+
+<div class="card">
+<h3>Unity Sudoku Game</h3>
+<p>Interactive puzzle game with timer and logic system.</p>
+</div>
+
+</section>
+
+<!-- ===== SKILLS ===== -->
+<section id="skills">
+<h2>Skills</h2>
+<p>HTML • CSS • Python • SQL • Unity • Networking</p>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section id="contact">
+<h2>Contact</h2>
+<p>Email: youremail@gmail.com</p>
+</section>
+
+<!-- ===== PEANUT BUTTER JELLY BANANA ===== -->
+<img src="banana.gif"
+     alt="Dancing Banana"
+     class="banana"
+     onerror="this.style.display='none';">
+
+<footer>
+<p>© 2026 Askley — Futuristic Portfolio</p>
+</footer>
+
+</body>
+</html>
